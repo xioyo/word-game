@@ -1,0 +1,22 @@
+export const words = [
+        'react',
+        'javascript',
+        'assembly',
+        'function',
+        'variable',
+        'object',
+        'component',
+        'interface',
+        'module',
+        'package',
+        'array',
+        'string',
+        'boolean',
+        'number',
+        'undefined',
+        'null',
+        'symbol',
+        'iterator',
+        'generator',
+        'promise'
+];
